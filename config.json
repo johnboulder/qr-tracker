@@ -12,9 +12,22 @@
       "flyer": "assets/garage-comedy-flyer.jpg"
     },
     {
+      "slug": "garage-comedy-show-dec-3",
+      "destination": "https://partiful.com/e/PYTodL7VMgboxjov1Nlm",
+      "label": "Garage Comedy Show - Thursday Dec 3rd 7:30PM",
+      "event_type": "qr_scan",
+      "flyer": "assets/garage-comedy-dec3-flyer.jpg"
+    },
+    {
       "slug": "ig/garage-comedy-show",
       "destination": "https://partiful.com/e/50DrIZm1Q1RsKX70GgJC",
       "label": "Garage Comedy Show - Saturday Nov 21st 7:00PM",
+      "event_type": "instagram_click"
+    },
+    {
+      "slug": "ig/garage-comedy-show-dec-3",
+      "destination": "https://partiful.com/e/PYTodL7VMgboxjov1Nlm",
+      "label": "Garage Comedy Show - Thursday Dec 3rd 7:30PM",
       "event_type": "instagram_click"
     },
     {
@@ -27,6 +40,12 @@
       "slug": "ad/garage-comedy-show",
       "destination": "https://partiful.com/e/50DrIZm1Q1RsKX70GgJC",
       "label": "Garage Comedy Show - Ad Link",
+      "event_type": "ad_click"
+    },
+    {
+      "slug": "ad/garage-comedy-show-dec-3",
+      "destination": "https://partiful.com/e/PYTodL7VMgboxjov1Nlm",
+      "label": "Garage Comedy Show Dec 3 - Ad Link",
       "event_type": "ad_click"
     }
   ]
